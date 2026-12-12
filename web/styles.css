@@ -118,6 +118,8 @@ input:focus, select:focus { border-color: #6a9888; box-shadow: 0 0 0 3px rgba(10
 .button:hover { transform: translateY(-1px); }
 .button-primary { color: white; background: var(--green); }
 .button-primary:hover { background: var(--green-dark); }
+.button-secondary { color: var(--green-dark); background: var(--green-pale); border: 1px solid rgba(47, 101, 88, 0.16); }
+.button-secondary:hover { background: #dce9df; }
 .button-full { width: 100%; margin-top: 21px; }
 .text-button { margin-top: 8px; padding: 3px 0; color: var(--green-dark); background: transparent; border: 0; font-size: 12px; text-decoration: underline; }
 .text-button-full { display: block; width: 100%; margin-top: 14px; text-align: center; }
