@@ -1,0 +1,9 @@
+# Local application data: may contain account and diagnosis records
+neko.sqlite3
+neko.sqlite3-*
+*.sqlite3
+*.sqlite3-*
+.env
+.env.*
+
+__pycache__/
