@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>相性診断</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+  <body data-page="diagnosis">
+    <header class="site-header"><a class="brand" href="diagnosis.html"><span class="brand-mark">n.</span><span>猫との出会い</span></a><div class="header-actions"><a class="button button-quiet" href="index.html">トップへ</a></div></header>
+    <main><section id="app-view" class="app-view">
+      <div class="welcome-row"><div><p class="eyebrow">YOUR CAT COMPATIBILITY</p><h1>あなたに合う猫との出会いを考える</h1></div><span class="welcome-paw">✳</span></div>
+      <nav class="section-tabs"><a class="section-tab is-active" href="diagnosis.html">相性診断</a><a class="section-tab" href="results.html">診断結果</a><a class="section-tab" href="breeds.html">猫種図鑑</a><a class="section-tab" href="saved.html">保存した診断</a></nav>
+      <section class="content-panel"><div class="panel-intro"><div><p class="eyebrow">01 / YOUR EVERYDAY</p><h2>暮らしについて教えてください</h2><p class="privacy-note">診断履歴はこのブラウザー内に保存されます。</p></div></div>
+        <form id="diagnosis-form" class="diagnosis-form">
+          <fieldset><legend><span class="question-number">01</span> あなたの世帯について</legend><div class="choice-grid choice-grid-four"><label class="choice-card"><input type="radio" name="life_stage" value="single" required><span>一人暮らし</span></label><label class="choice-card"><input type="radio" name="life_stage" value="couple"><span>夫婦・パートナー</span></label><label class="choice-card"><input type="radio" name="life_stage" value="family"><span>子どものいる家庭</span></label><label class="choice-card"><input type="radio" name="life_stage" value="senior"><span>シニア世帯</span></label></div></fieldset>
+          <fieldset><legend><span class="question-number">02</span> 週あたりの勤務時間</legend><div class="inline-field"><select id="weekly-hours" name="weekly_work_hours" required><option value="0">勤務なし</option><option value="20">週20時間</option><option value="30">週30時間</option><option value="40" selected>週40時間</option><option value="50">週50時間</option><option value="60">週60時間</option><option value="70">週70時間</option></select><span>在宅勤務の日数</span><select id="remote-days" name="remote_days" required><option value="0">週0日</option><option value="1">週1日</option><option value="2">週2日</option><option value="3">週3日</option><option value="4">週4日</option><option value="5">週5日</option></select></div></fieldset>
+          <fieldset><legend><span class="question-number">03</span> 住まいと室内環境</legend><div class="form-columns"><div><label class="sub-label" for="home-size">住まいの広さ</label><select id="home-size" name="home_size" required><option value="compact">コンパクト</option><option value="standard" selected>標準的</option><option value="spacious">ゆとりがある</option></select></div><div><label class="sub-label" for="enrichment">遊び場・上下運動の準備</label><select id="enrichment" name="enrichment" required><option value="basic">これから考えたい</option><option value="some" selected>遊び場を少し作れる</option><option value="rich">複数の遊び場を用意できる</option></select></div></div></fieldset>
+          <fieldset><legend><span class="question-number">04</span> 一緒に暮らしたい性格</legend><div class="choice-grid choice-grid-three"><label class="choice-card"><input type="radio" name="temperament" value="calm" required><span>落ち着いた</span></label><label class="choice-card"><input type="radio" name="temperament" value="balanced"><span>ほどよく遊び好き</span></label><label class="choice-card"><input type="radio" name="temperament" value="playful"><span>活発で遊び好き</span></label></div></fieldset>
+          <fieldset><legend><span class="question-number">05</span> 先住猫はいますか？</legend><div class="choice-grid choice-grid-two"><label class="choice-card"><input type="radio" name="existing_cat" value="yes" required><span>いる</span></label><label class="choice-card"><input type="radio" name="existing_cat" value="no"><span>いない</span></label></div></fieldset>
+          <button id="diagnosis-submit" class="button button-primary" type="submit">57種類との相性を診断する <span>→</span></button><p id="diagnosis-message" class="form-message" role="alert"></p>
+        </form>
+      </section>
+    </section></main><footer class="site-footer"><span>猫との出会い</span></footer><div id="toast" class="toast" role="status"></div>
+  </body>
+</html>
