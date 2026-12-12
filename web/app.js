@@ -140,7 +140,7 @@ function renderBreeds(breeds) {
       ? `<img class="breed-image" src="${escapeHtml(breed.image)}" alt="${escapeHtml(breed.name)}の写真" loading="lazy">`
       : '<span class="breed-image-placeholder">写真なし</span>';
     const details = breed.score_status === "provisional"
-      ? '<p class="breed-data-status">個別情報の確認前に設定した仮スコアです。</p>'
+      ? `<p>${escapeHtml(breed.summary)}</p><p class="breed-data-status">猫種の特徴は参考情報です。相性スコアは仮評価です。</p>`
       : `<dl><dt>性格</dt><dd>${escapeHtml(breed.personality)}</dd><dt>住環境</dt><dd>${escapeHtml(breed.home)}</dd><dt>留守番</dt><dd>${escapeHtml(breed.alone)}</dd><dt>先住猫との相性</dt><dd>${escapeHtml(breed.other_cats)}</dd><dt>健康・飼育の注意</dt><dd>${escapeHtml(breed.health)}</dd></dl>`;
     const sources = breed.sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)} ↗</a>`).join("");
     return `<details class="breed-card"><summary>${image}<div class="breed-title"><h3>${escapeHtml(breed.name)}</h3><p>${escapeHtml(breed.summary)}</p></div><span class="expand-icon">＋</span></summary><div class="breed-details">${details}<div class="source-list">${sources}</div></div></details>`;
