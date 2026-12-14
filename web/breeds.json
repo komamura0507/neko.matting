@@ -1,150 +1,5 @@
 [
   {
-    "id": "american-shorthair",
-    "name": "アメリカンショートヘア",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/American_shorthair_cat_Portrait.jpg/960px-American_shorthair_cat_Portrait.jpg",
-    "temperament": 4,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 4,
-    "cat_social": 4,
-    "summary": "親しみやすく遊び好きで、家族との時間を楽しみます。比較的自立心もあり、日々の遊びと落ち着ける場所がある住まいになじみやすい猫種です。",
-    "personality": "穏やかさと遊び好きな一面をあわせ持つ傾向があります。個体差があり、遊びの時間も大切です。",
-    "home": "室内で安全に過ごせることが基本です。遊び場や窓辺、休める場所を用意できる住環境が向いています。",
-    "care": "短毛で日々のお手入れは比較的シンプルですが、定期的なブラッシング、爪切り、歯のケアは必要です。",
-    "alone": "比較的自立した傾向と紹介されますが、毎日の遊びや交流は欠かせません。留守番の長さは個体に合わせてください。",
-    "other_cats": "他の動物にも比較的寛容と紹介されます。相性は個体差が大きく、段階的な対面が必要です。",
-    "health": "品種特有の病気が少ないと紹介されることがありますが、定期健診や体重管理は必要です。親猫の健康歴も確認しましょう。",
-    "lifespan": "12〜18年程度（猫全般の目安。個体差があります）",
-    "sources": [
-      {
-        "label": "Cat Fanciers' Association: American Shorthair",
-        "url": "https://cfa.org/breed/american-shorthair/"
-      },
-      {
-        "label": "Cornell Feline Health Center: Health Information",
-        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information"
-      }
-    ],
-    "caution": "体重が増えすぎないよう、食事量と運動量を定期的に見直してください。"
-  },
-  {
-    "id": "munchkin",
-    "name": "マンチカン",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Munchkin_cat_2.jpg/960px-Munchkin_cat_2.jpg",
-    "temperament": 4,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 4,
-    "summary": "好奇心旺盛で遊び好き。短い脚が特徴ですが、成猫の体格は通常の猫と同程度です。安全に動き回れる床面と、無理なく使える遊び場を整えましょう。",
-    "personality": "活発で好奇心が強い傾向があり、人や他のペットと遊ぶことを好むと紹介されています。",
-    "home": "広さだけでなく、段差や高所への上り下りに配慮した安全な室内環境を整えましょう。",
-    "care": "短毛・長毛の個体がいます。毛の長さに応じたブラッシングと、一般的な猫の日々のケアが必要です。",
-    "alone": "遊びや交流を好む傾向があります。留守番中の安全と刺激を確保し、帰宅後に遊ぶ時間を作りましょう。",
-    "other_cats": "子どもや他のペットとも暮らしやすいと紹介されますが、体格差や性格を考慮し、ゆっくり慣らしてください。",
-    "health": "短脚の特徴だけで健康状態は判断できません。歩き方や動きやすさを確認し、親猫の健康情報と獣医師への相談機会を確保しましょう。",
-    "lifespan": "15〜18年以上（TICA掲載の目安。個体差があります）",
-    "sources": [
-      {
-        "label": "TICA: Munchkin",
-        "url": "https://tica.org/breed/munchkin/"
-      },
-      {
-        "label": "Cornell Feline Health Center: Health Information",
-        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information"
-      }
-    ],
-    "caution": "短脚による動きやすさや健康面は個体ごとに確認し、健康診断の内容と親猫の情報を迎える前に尋ねましょう。"
-  },
-  {
-    "id": "siamese",
-    "name": "シャム",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Siamese_cat%2C_chocolate_point.jpg/960px-Siamese_cat%2C_chocolate_point.jpg",
-    "temperament": 5,
-    "space_need": 2,
-    "stimulation_need": 3,
-    "independence": 2,
-    "cat_social": 4,
-    "summary": "人との関わりを好み、よく声で気持ちを伝えることで知られます。知的で遊び好きな傾向があり、毎日の交流や刺激を用意できる家庭に向いています。",
-    "personality": "人への関心が強く、活発でよく声を出す傾向があると紹介されています。静かな猫を希望する場合は個体の様子を確認しましょう。",
-    "home": "室内で遊びや知的な刺激を得られる環境が向いています。安全なキャットタワーや知育玩具を活用できます。",
-    "care": "短毛のため毛のお手入れは比較的シンプルです。遊び、歯みがき、爪切りなど日常的なケアを続けましょう。",
-    "alone": "人との交流を強く求める傾向があるため、長時間の留守番が続く生活では環境づくりと帰宅後の交流が特に重要です。",
-    "other_cats": "他の猫と親しくなる個体もいます。人や猫との関わり方は個体差があるため、譲渡元・飼育元に性格を確認してください。",
-    "health": "進行性網膜萎縮やアミロイドーシスなどが報告されています。家系の健康歴や検査について、迎える前に確認しましょう。",
-    "lifespan": "12〜18年程度（猫全般の目安。個体差があります）",
-    "sources": [
-      {
-        "label": "Cat Fanciers' Association: Siamese",
-        "url": "https://cfa.org/breed/siamese/"
-      },
-      {
-        "label": "Cornell Feline Health Center: Health Information",
-        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information"
-      }
-    ],
-    "caution": "声の大きさや交流への期待は生活に影響します。性格と家系の健康情報を確認してください。"
-  },
-  {
-    "id": "russian-blue",
-    "name": "ロシアンブルー",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Russian_Blue_AB.jpg/960px-Russian_Blue_AB.jpg",
-    "temperament": 2,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 4,
-    "cat_social": 3,
-    "summary": "落ち着いた環境を好み、初対面では慎重な一面があると紹介されます。知的で遊びにも関心があり、安心できる隠れ場所と無理のない交流が大切です。",
-    "personality": "慎重で静かな環境を好む傾向があります。慣れるまで時間をかけられる家庭に向いています。",
-    "home": "静かに休める場所と、知育玩具などの適度な刺激を用意しましょう。来客時に隠れられる場所も役立ちます。",
-    "care": "短毛ですが密な被毛です。定期的なブラッシングに加え、食事量と体重の管理を心がけましょう。",
-    "alone": "比較的自立した面がある一方、毎日の交流や遊びは必要です。留守番時間だけで決めつけず個体の様子を確認してください。",
-    "other_cats": "他の動物と暮らす個体もいますが、環境の変化や騒がしさに慎重な場合があります。段階的に慣らしてください。",
-    "health": "特定の遺伝性疾患が知られていないと紹介されることがありますが、肥満予防と一般的な定期健診は必要です。",
-    "lifespan": "12〜18年程度（猫全般の目安。個体差があります）",
-    "sources": [
-      {
-        "label": "Cat Fanciers' Association: Russian Blue",
-        "url": "https://cfa.org/breed/russian-blue/"
-      },
-      {
-        "label": "Cornell Feline Health Center: Health Information",
-        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information"
-      }
-    ],
-    "caution": "環境変化への反応には個体差があります。静かに慣れる時間を取れるか検討しましょう。"
-  },
-  {
-    "id": "minuet",
-    "name": "ミヌエット",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Minuet_Cat.png/960px-Minuet_Cat.png",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "ペルシャ系とマンチカン系の特徴を持つ猫種として知られ、短脚・長脚や被毛の長さにも個体差があります。穏やかさと遊び心の両面を見て、個体に合うケアを準備しましょう。",
-    "personality": "人懐こさや遊び好きな面が紹介されていますが、性格は個体差があります。実際の反応を確かめましょう。",
-    "home": "室内で安全に過ごせる環境が基本です。脚の長さや動き方に合わせ、休憩場所や遊び場を調整してください。",
-    "care": "長毛・短毛の個体がいます。長毛では毛玉を防ぐブラッシングなど、被毛に応じたお手入れが必要です。",
-    "alone": "人との関わりや遊びを好む個体もいます。留守番の適性は猫種名だけで判断せず、個体の様子を確かめてください。",
-    "other_cats": "他の猫との相性は個体差があります。迎える前に先住猫との対面方法を相談し、別々の居場所も用意しましょう。",
-    "health": "短脚・長毛・顔立ちなどの特徴は個体差があります。歩行、呼吸、目や鼻の状態、親猫の健康検査について確認してください。",
-    "lifespan": "12〜18年程度（猫全般の目安。個体差があります）",
-    "sources": [
-      {
-        "label": "TICA: Minuet",
-        "url": "https://tica.org/breed/minuet/"
-      },
-      {
-        "label": "Cornell Feline Health Center: Health Information",
-        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information"
-      }
-    ],
-    "caution": "公的な品種情報や健康情報が限られる場合があります。親猫の健康記録、検査内容、飼育環境を具体的に確認しましょう。"
-  },
-  {
     "id": "abyssinian",
     "name": "アビシニアン",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Abyssinian_cat.png",
@@ -189,6 +44,35 @@
         "url": "https://commons.wikimedia.org/wiki/File:American_curl_2.jpg"
       }
     ]
+  },
+  {
+    "id": "american-shorthair",
+    "name": "アメリカンショートヘア",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/American_shorthair_cat_Portrait.jpg/960px-American_shorthair_cat_Portrait.jpg",
+    "temperament": 4,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 4,
+    "cat_social": 4,
+    "summary": "親しみやすく遊び好きで、家族との時間を楽しみます。比較的自立心もあり、日々の遊びと落ち着ける場所がある住まいになじみやすい猫種です。",
+    "personality": "穏やかさと遊び好きな一面をあわせ持つ傾向があります。個体差があり、遊びの時間も大切です。",
+    "home": "室内で安全に過ごせることが基本です。遊び場や窓辺、休める場所を用意できる住環境が向いています。",
+    "care": "短毛で日々のお手入れは比較的シンプルですが、定期的なブラッシング、爪切り、歯のケアは必要です。",
+    "alone": "比較的自立した傾向と紹介されますが、毎日の遊びや交流は欠かせません。留守番の長さは個体に合わせてください。",
+    "other_cats": "他の動物にも比較的寛容と紹介されます。相性は個体差が大きく、段階的な対面が必要です。",
+    "health": "品種特有の病気が少ないと紹介されることがありますが、定期健診や体重管理は必要です。親猫の健康歴も確認しましょう。",
+    "lifespan": "12〜18年程度（猫全般の目安。個体差があります）",
+    "sources": [
+      {
+        "label": "Cat Fanciers' Association: American Shorthair",
+        "url": "https://cfa.org/breed/american-shorthair/"
+      },
+      {
+        "label": "Cornell Feline Health Center: Health Information",
+        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information"
+      }
+    ],
+    "caution": "体重が増えすぎないよう、食事量と運動量を定期的に見直してください。"
   },
   {
     "id": "american-wirehair",
@@ -329,29 +213,6 @@
     ]
   },
   {
-    "id": "cornish-rex",
-    "name": "コーニッシュ・レックス",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rex_staredown.jpg/960px-Rex_staredown.jpg",
-    "score_status": "provisional",
-    "temperament": 5,
-    "space_need": 3,
-    "stimulation_need": 3,
-    "independence": 2,
-    "cat_social": 3,
-    "summary": "細く柔らかな巻き毛と、しなやかな体つきが特徴。短毛で、活発に遊ぶことを好む傾向があります。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Rex_staredown.jpg"
-      }
-    ]
-  },
-  {
     "id": "korat",
     "name": "コラット",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Korat_cat_wikipedia.jpg/960px-Korat_cat_wikipedia.jpg",
@@ -371,6 +232,29 @@
       {
         "label": "写真の出典（Wikimedia Commons）",
         "url": "https://commons.wikimedia.org/wiki/File:Korat_cat_wikipedia.jpg"
+      }
+    ]
+  },
+  {
+    "id": "cornish-rex",
+    "name": "コーニッシュ・レックス",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rex_staredown.jpg/960px-Rex_staredown.jpg",
+    "score_status": "provisional",
+    "temperament": 5,
+    "space_need": 3,
+    "stimulation_need": 3,
+    "independence": 2,
+    "cat_social": 3,
+    "summary": "細く柔らかな巻き毛と、しなやかな体つきが特徴。短毛で、活発に遊ぶことを好む傾向があります。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Rex_staredown.jpg"
       }
     ]
   },
@@ -398,27 +282,33 @@
     ]
   },
   {
-    "id": "japanese-bobtail",
-    "name": "ジャパニーズ・ボブテイル",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/JapaneseBobtailBlueEyedMi-ke.JPG",
-    "score_status": "provisional",
-    "temperament": 4,
+    "id": "siamese",
+    "name": "シャム",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Siamese_cat%2C_chocolate_point.jpg/960px-Siamese_cat%2C_chocolate_point.jpg",
+    "temperament": 5,
     "space_need": 2,
     "stimulation_need": 3,
     "independence": 2,
     "cat_social": 4,
-    "summary": "丸く短い「ポンポン」のような尾が特徴。毛色や毛の長さはさまざまで、日本でも古くから親しまれています。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "summary": "人との関わりを好み、よく声で気持ちを伝えることで知られます。知的で遊び好きな傾向があり、毎日の交流や刺激を用意できる家庭に向いています。",
+    "personality": "人への関心が強く、活発でよく声を出す傾向があると紹介されています。静かな猫を希望する場合は個体の様子を確認しましょう。",
+    "home": "室内で遊びや知的な刺激を得られる環境が向いています。安全なキャットタワーや知育玩具を活用できます。",
+    "care": "短毛のため毛のお手入れは比較的シンプルです。遊び、歯みがき、爪切りなど日常的なケアを続けましょう。",
+    "alone": "人との交流を強く求める傾向があるため、長時間の留守番が続く生活では環境づくりと帰宅後の交流が特に重要です。",
+    "other_cats": "他の猫と親しくなる個体もいます。人や猫との関わり方は個体差があるため、譲渡元・飼育元に性格を確認してください。",
+    "health": "進行性網膜萎縮やアミロイドーシスなどが報告されています。家系の健康歴や検査について、迎える前に確認しましょう。",
+    "lifespan": "12〜18年程度（猫全般の目安。個体差があります）",
     "sources": [
       {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
+        "label": "Cat Fanciers' Association: Siamese",
+        "url": "https://cfa.org/breed/siamese/"
       },
       {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:JapaneseBobtailBlueEyedMi-ke.JPG"
+        "label": "Cornell Feline Health Center: Health Information",
+        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information"
       }
-    ]
+    ],
+    "caution": "声の大きさや交流への期待は生活に影響します。性格と家系の健康情報を確認してください。"
   },
   {
     "id": "chartreux",
@@ -463,6 +353,29 @@
       {
         "label": "写真の出典（Wikimedia Commons）",
         "url": "https://commons.wikimedia.org/wiki/File:Singapura_cat_breed.jpg"
+      }
+    ]
+  },
+  {
+    "id": "japanese-bobtail",
+    "name": "ジャパニーズ・ボブテイル",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/JapaneseBobtailBlueEyedMi-ke.JPG",
+    "score_status": "provisional",
+    "temperament": 4,
+    "space_need": 2,
+    "stimulation_need": 3,
+    "independence": 2,
+    "cat_social": 4,
+    "summary": "丸く短い「ポンポン」のような尾が特徴。毛色や毛の長さはさまざまで、日本でも古くから親しまれています。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:JapaneseBobtailBlueEyedMi-ke.JPG"
       }
     ]
   },
@@ -720,29 +633,6 @@
     ]
   },
   {
-    "id": "japanese-cat",
-    "name": "日本ネコ",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/960px-Cat_November_2010-1a.jpg",
-    "score_status": "provisional",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "特定の純血種ではなく、日本で暮らす雑種・家庭猫を指す呼び方です。毛色、体格、性格は一匹ずつ異なります。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg"
-      }
-    ]
-  },
-  {
     "id": "norwegian-forest-cat",
     "name": "ノルウェージャンフォレストキャット",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Norwegian_forest_cat.png/960px-Norwegian_forest_cat.png",
@@ -762,52 +652,6 @@
       {
         "label": "写真の出典（Wikimedia Commons）",
         "url": "https://commons.wikimedia.org/wiki/File:Norwegian_forest_cat.png"
-      }
-    ]
-  },
-  {
-    "id": "birman",
-    "name": "バーマン",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Birman_red_lynx_point_02.jpg/960px-Birman_red_lynx_point_02.jpg",
-    "score_status": "provisional",
-    "temperament": 4,
-    "space_need": 2,
-    "stimulation_need": 3,
-    "independence": 2,
-    "cat_social": 4,
-    "summary": "青い目、ポイントカラー、白い足先が特徴の半長毛種。穏やかで人なつこい性格とされます。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Birman_red_lynx_point_02.jpg"
-      }
-    ]
-  },
-  {
-    "id": "burmese",
-    "name": "バーミーズ",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/British_burmese_-_Andel_Alois_at_Cat_show.JPG",
-    "score_status": "provisional",
-    "temperament": 4,
-    "space_need": 2,
-    "stimulation_need": 3,
-    "independence": 2,
-    "cat_social": 4,
-    "summary": "つやのある短毛と筋肉質の体つきが特徴。人との交流を好み、瞳は金色系が多く見られます。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:British_burmese_-_Andel_Alois_at_Cat_show.JPG"
       }
     ]
   },
@@ -858,6 +702,52 @@
     ]
   },
   {
+    "id": "birman",
+    "name": "バーマン",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Birman_red_lynx_point_02.jpg/960px-Birman_red_lynx_point_02.jpg",
+    "score_status": "provisional",
+    "temperament": 4,
+    "space_need": 2,
+    "stimulation_need": 3,
+    "independence": 2,
+    "cat_social": 4,
+    "summary": "青い目、ポイントカラー、白い足先が特徴の半長毛種。穏やかで人なつこい性格とされます。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Birman_red_lynx_point_02.jpg"
+      }
+    ]
+  },
+  {
+    "id": "burmese",
+    "name": "バーミーズ",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/British_burmese_-_Andel_Alois_at_Cat_show.JPG",
+    "score_status": "provisional",
+    "temperament": 4,
+    "space_need": 2,
+    "stimulation_need": 3,
+    "independence": 2,
+    "cat_social": 4,
+    "summary": "つやのある短毛と筋肉質の体つきが特徴。人との交流を好み、瞳は金色系が多く見られます。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:British_burmese_-_Andel_Alois_at_Cat_show.JPG"
+      }
+    ]
+  },
+  {
     "id": "himalayan",
     "name": "ヒマラヤン",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sonny_Bunny.jpg/960px-Sonny_Bunny.jpg",
@@ -904,29 +794,6 @@
     ]
   },
   {
-    "id": "persian",
-    "name": "ペルシャ",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Persialainen.jpg",
-    "score_status": "provisional",
-    "temperament": 2,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 4,
-    "cat_social": 3,
-    "summary": "長く豊かな毛と丸い顔立ちが特徴。日々のブラッシングが必要で、鼻の短い個体では呼吸や目のケアにも注意します。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg"
-      }
-    ]
-  },
-  {
     "id": "bengal",
     "name": "ベンガル",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Paintedcats_Red_Star_standing.jpg/960px-Paintedcats_Red_Star_standing.jpg",
@@ -946,6 +813,29 @@
       {
         "label": "写真の出典（Wikimedia Commons）",
         "url": "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg"
+      }
+    ]
+  },
+  {
+    "id": "persian",
+    "name": "ペルシャ",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Persialainen.jpg",
+    "score_status": "provisional",
+    "temperament": 2,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 4,
+    "cat_social": 3,
+    "summary": "長く豊かな毛と丸い顔立ちが特徴。日々のブラッシングが必要で、鼻の短い個体では呼吸や目のケアにも注意します。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg"
       }
     ]
   },
@@ -996,6 +886,35 @@
     ]
   },
   {
+    "id": "munchkin",
+    "name": "マンチカン",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Munchkin_cat_2.jpg/960px-Munchkin_cat_2.jpg",
+    "temperament": 4,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 4,
+    "summary": "好奇心旺盛で遊び好き。短い脚が特徴ですが、成猫の体格は通常の猫と同程度です。安全に動き回れる床面と、無理なく使える遊び場を整えましょう。",
+    "personality": "活発で好奇心が強い傾向があり、人や他のペットと遊ぶことを好むと紹介されています。",
+    "home": "広さだけでなく、段差や高所への上り下りに配慮した安全な室内環境を整えましょう。",
+    "care": "短毛・長毛の個体がいます。毛の長さに応じたブラッシングと、一般的な猫の日々のケアが必要です。",
+    "alone": "遊びや交流を好む傾向があります。留守番中の安全と刺激を確保し、帰宅後に遊ぶ時間を作りましょう。",
+    "other_cats": "子どもや他のペットとも暮らしやすいと紹介されますが、体格差や性格を考慮し、ゆっくり慣らしてください。",
+    "health": "短脚の特徴だけで健康状態は判断できません。歩き方や動きやすさを確認し、親猫の健康情報と獣医師への相談機会を確保しましょう。",
+    "lifespan": "15〜18年以上（TICA掲載の目安。個体差があります）",
+    "sources": [
+      {
+        "label": "TICA: Munchkin",
+        "url": "https://tica.org/breed/munchkin/"
+      },
+      {
+        "label": "Cornell Feline Health Center: Health Information",
+        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information"
+      }
+    ],
+    "caution": "短脚による動きやすさや健康面は個体ごとに確認し、健康診断の内容と親猫の情報を迎える前に尋ねましょう。"
+  },
+  {
     "id": "munchikarl",
     "name": "マンチカール",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Longhairedmunchkin.jpg",
@@ -1017,6 +936,265 @@
         "url": "https://commons.wikimedia.org/wiki/File:Longhairedmunchkin.jpg"
       }
     ]
+  },
+  {
+    "id": "mix-kijitora",
+    "name": "MIX キジトラ",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/960px-Cat_November_2010-1a.jpg",
+    "score_status": "provisional",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "茶色地に黒い縞が入る、家庭猫によく見られる毛柄です。猫種ではなく模様の呼び名で、性格や体格はさまざまです。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mix-gray",
+    "name": "MIX グレー",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/European_shorthair_cat.png/960px-European_shorthair_cat.png",
+    "score_status": "provisional",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "灰色の毛色の猫を指す呼び方で、猫種ではありません。毛の長さや模様、性格には個体差があります。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:European_shorthair_cat.png"
+      }
+    ]
+  },
+  {
+    "id": "mix-sabatora",
+    "name": "MIX サバトラ",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/960px-Cat_November_2010-1a.jpg",
+    "score_status": "provisional",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "灰色地に黒い縞が入る毛柄です。猫種ではなく模様の呼び名で、毛の長さや性格は一匹ずつ異なります。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mix-tortoiseshell",
+    "name": "MIX サビ",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tortie_glam_(4164328423).jpg/960px-Tortie_glam_(4164328423).jpg",
+    "score_status": "provisional",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "黒系と赤茶系の毛色がまだらに混ざる毛柄です。猫種ではなく模様の呼び名で、メスに多いもののオスもいます。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Tortie_glam_(4164328423).jpg"
+      }
+    ]
+  },
+  {
+    "id": "mix-calico",
+    "name": "MIX ミケ",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/CalicoCat.jpg/960px-CalicoCat.jpg",
+    "score_status": "provisional",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "白地に黒と茶・オレンジ系の色が入る三毛模様です。猫種ではなく毛柄の呼び名で、ほとんどがメスです。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:CalicoCat.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mix-white",
+    "name": "MIX 白",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Felis_catus-cat_on_snow.jpg/960px-Felis_catus-cat_on_snow.jpg",
+    "score_status": "provisional",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "白い毛色の猫を指す呼び方で、猫種ではありません。白毛で青い目の猫には聴覚に特徴がある場合があり、必要に応じて確認します。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mix-brown-white",
+    "name": "MIX 茶×白",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/960px-Cat_November_2010-1a.jpg",
+    "score_status": "provisional",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "茶色と白の毛色が入った猫の呼び方です。猫種ではなく毛柄を表し、毛の長さや模様はさまざまです。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mix-chatora",
+    "name": "MIX 茶トラ",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Orange_Tabby_Cat_sitting_on_a_couch.jpg/960px-Orange_Tabby_Cat_sitting_on_a_couch.jpg",
+    "score_status": "provisional",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "オレンジやクリーム色に縞が入る毛柄です。猫種ではなく模様の呼び名で、オスに多く見られます。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Orange_Tabby_Cat_sitting_on_a_couch.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mix-black",
+    "name": "MIX 黒",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Blackcat-Lilith.jpg",
+    "score_status": "provisional",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "黒い毛色の猫を指す呼び方で、猫種ではありません。毛の長さや体格、性格はさまざまです。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Blackcat-Lilith.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mix-black-white",
+    "name": "MIX 黒×白",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Black_and_white_cat%E2%80%93IMG_6332_02.jpg/960px-Black_and_white_cat%E2%80%93IMG_6332_02.jpg",
+    "score_status": "provisional",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "黒と白の模様を持つ猫の呼び方です。猫種ではなく毛柄を表し、模様の入り方は一匹ずつ異なります。",
+    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
+    "sources": [
+      {
+        "label": "ねこのきもち 猫種図鑑（名称参照）",
+        "url": "https://cat.benesse.ne.jp/catlist/"
+      },
+      {
+        "label": "写真の出典（Wikimedia Commons）",
+        "url": "https://commons.wikimedia.org/wiki/File:Black_and_white_cat%E2%80%93IMG_6332_02.jpg"
+      }
+    ]
+  },
+  {
+    "id": "minuet",
+    "name": "ミヌエット",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Minuet_Cat.png/960px-Minuet_Cat.png",
+    "temperament": 3,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 3,
+    "cat_social": 3,
+    "summary": "ペルシャ系とマンチカン系の特徴を持つ猫種として知られ、短脚・長脚や被毛の長さにも個体差があります。穏やかさと遊び心の両面を見て、個体に合うケアを準備しましょう。",
+    "personality": "人懐こさや遊び好きな面が紹介されていますが、性格は個体差があります。実際の反応を確かめましょう。",
+    "home": "室内で安全に過ごせる環境が基本です。脚の長さや動き方に合わせ、休憩場所や遊び場を調整してください。",
+    "care": "長毛・短毛の個体がいます。長毛では毛玉を防ぐブラッシングなど、被毛に応じたお手入れが必要です。",
+    "alone": "人との関わりや遊びを好む個体もいます。留守番の適性は猫種名だけで判断せず、個体の様子を確かめてください。",
+    "other_cats": "他の猫との相性は個体差があります。迎える前に先住猫との対面方法を相談し、別々の居場所も用意しましょう。",
+    "health": "短脚・長毛・顔立ちなどの特徴は個体差があります。歩行、呼吸、目や鼻の状態、親猫の健康検査について確認してください。",
+    "lifespan": "12〜18年程度（猫全般の目安。個体差があります）",
+    "sources": [
+      {
+        "label": "TICA: Minuet",
+        "url": "https://tica.org/breed/minuet/"
+      },
+      {
+        "label": "Cornell Feline Health Center: Health Information",
+        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information"
+      }
+    ],
+    "caution": "公的な品種情報や健康情報が限られる場合があります。親猫の健康記録、検査内容、飼育環境を具体的に確認しましょう。"
   },
   {
     "id": "maine-coon",
@@ -1111,8 +1289,37 @@
     ]
   },
   {
-    "id": "mix-kijitora",
-    "name": "MIX キジトラ",
+    "id": "russian-blue",
+    "name": "ロシアンブルー",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Russian_Blue_AB.jpg/960px-Russian_Blue_AB.jpg",
+    "temperament": 2,
+    "space_need": 2,
+    "stimulation_need": 2,
+    "independence": 4,
+    "cat_social": 3,
+    "summary": "落ち着いた環境を好み、初対面では慎重な一面があると紹介されます。知的で遊びにも関心があり、安心できる隠れ場所と無理のない交流が大切です。",
+    "personality": "慎重で静かな環境を好む傾向があります。慣れるまで時間をかけられる家庭に向いています。",
+    "home": "静かに休める場所と、知育玩具などの適度な刺激を用意しましょう。来客時に隠れられる場所も役立ちます。",
+    "care": "短毛ですが密な被毛です。定期的なブラッシングに加え、食事量と体重の管理を心がけましょう。",
+    "alone": "比較的自立した面がある一方、毎日の交流や遊びは必要です。留守番時間だけで決めつけず個体の様子を確認してください。",
+    "other_cats": "他の動物と暮らす個体もいますが、環境の変化や騒がしさに慎重な場合があります。段階的に慣らしてください。",
+    "health": "特定の遺伝性疾患が知られていないと紹介されることがありますが、肥満予防と一般的な定期健診は必要です。",
+    "lifespan": "12〜18年程度（猫全般の目安。個体差があります）",
+    "sources": [
+      {
+        "label": "Cat Fanciers' Association: Russian Blue",
+        "url": "https://cfa.org/breed/russian-blue/"
+      },
+      {
+        "label": "Cornell Feline Health Center: Health Information",
+        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information"
+      }
+    ],
+    "caution": "環境変化への反応には個体差があります。静かに慣れる時間を取れるか検討しましょう。"
+  },
+  {
+    "id": "japanese-cat",
+    "name": "日本ネコ",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/960px-Cat_November_2010-1a.jpg",
     "score_status": "provisional",
     "temperament": 3,
@@ -1120,7 +1327,7 @@
     "stimulation_need": 2,
     "independence": 3,
     "cat_social": 3,
-    "summary": "茶色地に黒い縞が入る、家庭猫によく見られる毛柄です。猫種ではなく模様の呼び名で、性格や体格はさまざまです。",
+    "summary": "特定の純血種ではなく、日本で暮らす雑種・家庭猫を指す呼び方です。毛色、体格、性格は一匹ずつ異なります。",
     "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
     "sources": [
       {
@@ -1130,213 +1337,6 @@
       {
         "label": "写真の出典（Wikimedia Commons）",
         "url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg"
-      }
-    ]
-  },
-  {
-    "id": "mix-sabatora",
-    "name": "MIX サバトラ",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/960px-Cat_November_2010-1a.jpg",
-    "score_status": "provisional",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "灰色地に黒い縞が入る毛柄です。猫種ではなく模様の呼び名で、毛の長さや性格は一匹ずつ異なります。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg"
-      }
-    ]
-  },
-  {
-    "id": "mix-chatora",
-    "name": "MIX 茶トラ",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Orange_Tabby_Cat_sitting_on_a_couch.jpg/960px-Orange_Tabby_Cat_sitting_on_a_couch.jpg",
-    "score_status": "provisional",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "オレンジやクリーム色に縞が入る毛柄です。猫種ではなく模様の呼び名で、オスに多く見られます。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Orange_Tabby_Cat_sitting_on_a_couch.jpg"
-      }
-    ]
-  },
-  {
-    "id": "mix-black",
-    "name": "MIX 黒",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Blackcat-Lilith.jpg",
-    "score_status": "provisional",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "黒い毛色の猫を指す呼び方で、猫種ではありません。毛の長さや体格、性格はさまざまです。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Blackcat-Lilith.jpg"
-      }
-    ]
-  },
-  {
-    "id": "mix-gray",
-    "name": "MIX グレー",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/European_shorthair_cat.png/960px-European_shorthair_cat.png",
-    "score_status": "provisional",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "灰色の毛色の猫を指す呼び方で、猫種ではありません。毛の長さや模様、性格には個体差があります。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:European_shorthair_cat.png"
-      }
-    ]
-  },
-  {
-    "id": "mix-white",
-    "name": "MIX 白",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Felis_catus-cat_on_snow.jpg/960px-Felis_catus-cat_on_snow.jpg",
-    "score_status": "provisional",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "白い毛色の猫を指す呼び方で、猫種ではありません。白毛で青い目の猫には聴覚に特徴がある場合があり、必要に応じて確認します。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow.jpg"
-      }
-    ]
-  },
-  {
-    "id": "mix-black-white",
-    "name": "MIX 黒×白",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Black_and_white_cat%E2%80%93IMG_6332_02.jpg/960px-Black_and_white_cat%E2%80%93IMG_6332_02.jpg",
-    "score_status": "provisional",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "黒と白の模様を持つ猫の呼び方です。猫種ではなく毛柄を表し、模様の入り方は一匹ずつ異なります。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Black_and_white_cat%E2%80%93IMG_6332_02.jpg"
-      }
-    ]
-  },
-  {
-    "id": "mix-brown-white",
-    "name": "MIX 茶×白",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/960px-Cat_November_2010-1a.jpg",
-    "score_status": "provisional",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "茶色と白の毛色が入った猫の呼び方です。猫種ではなく毛柄を表し、毛の長さや模様はさまざまです。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg"
-      }
-    ]
-  },
-  {
-    "id": "mix-tortoiseshell",
-    "name": "MIX サビ",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tortie_glam_(4164328423).jpg/960px-Tortie_glam_(4164328423).jpg",
-    "score_status": "provisional",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "黒系と赤茶系の毛色がまだらに混ざる毛柄です。猫種ではなく模様の呼び名で、メスに多いもののオスもいます。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:Tortie_glam_(4164328423).jpg"
-      }
-    ]
-  },
-  {
-    "id": "mix-calico",
-    "name": "MIX ミケ",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/CalicoCat.jpg/960px-CalicoCat.jpg",
-    "score_status": "provisional",
-    "temperament": 3,
-    "space_need": 2,
-    "stimulation_need": 2,
-    "independence": 3,
-    "cat_social": 3,
-    "summary": "白地に黒と茶・オレンジ系の色が入る三毛模様です。猫種ではなく毛柄の呼び名で、ほとんどがメスです。",
-    "caution": "個別情報の確認前に設定した仮評価です。実際の性格や飼育条件を必ず確認してください。",
-    "sources": [
-      {
-        "label": "ねこのきもち 猫種図鑑（名称参照）",
-        "url": "https://cat.benesse.ne.jp/catlist/"
-      },
-      {
-        "label": "写真の出典（Wikimedia Commons）",
-        "url": "https://commons.wikimedia.org/wiki/File:CalicoCat.jpg"
       }
     ]
   }
